@@ -1,5 +1,5 @@
 const JO_DATA = {
-  "generated_at": "2026-11-27T20:39:16.944161+00:00",
+  "generated_at": "2026-11-30T20:26:56.398983+00:00",
   "categories": {
     "enseignement_agricole": "Enseignement agricole & EPLEFPA",
     "concours": "Concours & recrutements MASA",
@@ -10,6 +10,42 @@ const JO_DATA = {
   },
   "weeks": {
     "2026-W48": [
+      {
+        "title": "Décision du 25 novembre 2026 portant délégation de signature (direction générale de l'enseignement et de la recherche)",
+        "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055160220",
+        "id": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055160220",
+        "date": "2026-11-29",
+        "author": "Ministère de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire",
+        "nature": "DECISION",
+        "summary": "La directrice générale de l'enseignement et de la recherche, Vu le décret n° 2005-850 du 27 juillet 2005 modifié relatif aux délégations de signature des membres du Gouvernement, notamment son article 3 ; Vu le décret n° 2008-636 du 30 juin 2008 modifié fixant l'organisation de l'administration centrale du ministère chargé de l'agriculture, de l'agroalimentaire et de la forêt ; Vu l'arrêté du 2 juin 2023 modifié portant organisation et attributions de la direction générale de l'enseignement et d",
+        "categories": [
+          "enseignement_agricole"
+        ]
+      },
+      {
+        "title": "Avis de vacance d'un emploi de sous-directeur",
+        "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055160405",
+        "id": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055160405",
+        "date": "2026-11-29",
+        "author": "Ministère de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire",
+        "nature": "AVIS",
+        "summary": "",
+        "categories": [
+          "avis_vacance"
+        ]
+      },
+      {
+        "title": "Arrêté du 24 novembre 2026 relatif aux cycles de travail et obligations de service des agents contractuels exerçant en centres de formation pour apprentis, en centres de formation professionnelle continue et centres de formation professionnelle continue et d'apprentissage au sein des établissements publics d'enseignement et de formation professionnelle agricoles",
+        "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055159075",
+        "id": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055159075",
+        "date": "2026-11-28",
+        "author": "Ministère de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire",
+        "nature": "ARRETE",
+        "summary": "La ministre de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire, Vu le code général de la fonction publique ; Vu le code rural et de la pêche maritime, notamment ses articles R. 811-23 et R. 811-93-1 ; Vu le décret n° 99-298 du 16 avril 1999 relatif à l'organisation administrative et financière des établissements d'enseignement dont la responsabilité et la charge incombent entièrement à l'Etat ; Vu le décret n° 2000-815 du 25 août 2000 relatif à l'aménagement et à la réduct",
+        "categories": [
+          "statuts"
+        ]
+      },
       {
         "title": "Arrêté du 20 novembre 2026 portant création de l'option Agritourisme du certificat de spécialisation agricole et fixant ses conditions de délivrance",
         "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055150484",
@@ -2718,6 +2754,6 @@ const JO_DATA = {
       }
     ]
   },
-  "total_texts": 223,
+  "total_texts": 226,
   "scope_note": "Journal officiel (JORF) via Légifrance. Le Bulletin officiel du ministère de l'Agriculture (BO Agri) est exclu du périmètre."
 };

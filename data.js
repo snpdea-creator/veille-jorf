@@ -1,5 +1,5 @@
 const JO_DATA = {
-  "generated_at": "2026-12-02T10:03:11.228435+00:00",
+  "generated_at": "2026-12-03T09:18:53.195611+00:00",
   "categories": {
     "enseignement_agricole": "Enseignement agricole & EPLEFPA",
     "concours": "Concours & recrutements MASA",
@@ -10,6 +10,18 @@ const JO_DATA = {
   },
   "weeks": {
     "2026-W49": [
+      {
+        "title": "Décret du 2 décembre 2026 portant nomination du directeur général de la performance économique et environnementale des entreprises - M. HALLIEZ (Grégoire)",
+        "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055177911",
+        "id": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055177911",
+        "date": "2026-12-03",
+        "author": "Ministère de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire",
+        "nature": "DECRET",
+        "summary": "Le Président de la République, Sur le rapport du Premier ministre et de la ministre de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire, Vu la Constitution, notamment son article 13 ; Vu le code général de la fonction publique, notamment son article L. 121-1 ; Vu le décret n° 2008-636 du 30 juin 2008 modifié fixant l'organisation de l'administration centrale du ministère chargé de l'agriculture, de l'alimentation, de l'agroalimentaire et de la forêt ; Le Conseil des ministr",
+        "categories": [
+          "nominations"
+        ]
+      },
       {
         "title": "Arrêté du 30 novembre 2026 portant renouvellement d'une inspectrice adjointe (groupe III) au Conseil général de l'alimentation, de l'agriculture et des espaces ruraux",
         "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055175640",
@@ -2840,6 +2852,6 @@ const JO_DATA = {
       }
     ]
   },
-  "total_texts": 233,
+  "total_texts": 234,
   "scope_note": "Journal officiel (JORF) via Légifrance. Le Bulletin officiel du ministère de l'Agriculture (BO Agri) est exclu du périmètre."
 };

@@ -1,5 +1,5 @@
 const JO_DATA = {
-  "generated_at": "2026-12-03T09:18:53.195611+00:00",
+  "generated_at": "2026-12-03T14:26:43.216429+00:00",
   "categories": {
     "enseignement_agricole": "Enseignement agricole & EPLEFPA",
     "concours": "Concours & recrutements MASA",

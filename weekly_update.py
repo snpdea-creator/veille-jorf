@@ -52,6 +52,10 @@ EMPLOI_TRAVAIL_TERMS = ["ddetspp", "ddets", "dreets", "drieets",
     "direction régionale et interdépartementale de l'économie, de l'emploi, du travail et des solidarités"]
 # Autres structures dont les avis de vacance sont suivis (SGAR = secrétariat général pour les affaires régionales)
 AVIS_AUTRES_TERMS = ["secrétariat général pour les affaires régionales",
+    # DDI avec agents du MASA : DDT/DDTM, DDPP, DDCSPP
+    "direction départementale des territoires", "ddt", "ddtm",
+    "direction départementale de la protection des populations", "ddpp",
+    "direction départementale de la cohésion sociale et de la protection des populations", "ddcspp",
     "secrétariat général aux affaires régionales", "sgar"]
 MASA_MINISTRY_TERMS = ["ministère de l'agriculture", "agro-alimentaire", "souveraineté alimentaire"]
 
@@ -215,7 +219,10 @@ def categorize(entry):
         "concours de recrutement"])
 
     # Assignation unique par priorité (du plus spécifique/actionnable au résiduel)
-    if is_avis_vacance:
+    # Un arrêté de NOMINATION qui cite « Vu l'avis de vacance d'un emploi… » dans ses visas n'est pas
+    # un avis de vacance : on ne retient la catégorie que si le titre est un avis, ou n'est pas une nomination.
+    title_is_avis = "avis de vacance" in title.lower()
+    if is_avis_vacance and (title_is_avis or not title_nomination):
         return ["avis_vacance"]
     if has_statut and not is_pure_nomination:
         return ["statuts"]
@@ -239,7 +246,12 @@ def categorize(entry):
 
 def main():
     now = datetime.now(timezone.utc)
-    cutoff = now - timedelta(days=14)  # chevauchement de 14 jours
+    # Fenêtre de recherche : 14 jours par défaut, réglable au lancement manuel (rattrapage)
+    try:
+        days = max(1, int(os.environ.get("JORF_DAYS") or 14))
+    except ValueError:
+        days = 14
+    cutoff = now - timedelta(days=days)
 
     fetched = {}
     feeds_ok = 0
@@ -248,7 +260,7 @@ def main():
     # Source principale : open data DILA (fiable, complet, sans auth, sans lag d'indexation)
     try:
         from fetch_dila import fetch_recent_entries
-        dila = fetch_recent_entries(days=14)
+        dila = fetch_recent_entries(days=days)
     except Exception:
         dila = []
     if dila:

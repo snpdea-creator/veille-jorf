@@ -6,7 +6,12 @@ on:
     # En heure d'été (UTC+2, fin mars à fin octobre), remplacer par '30 6' et '0 11'.
     - cron: '30 7 * * 1-5'
     - cron: '0 12 * * 1-5'
-  workflow_dispatch: {}   # permet de lancer manuellement depuis l'onglet Actions
+  workflow_dispatch:      # permet de lancer manuellement depuis l'onglet Actions
+    inputs:
+      days:
+        description: "Nombre de jours à revérifier (14 en temps normal, plus pour un rattrapage)"
+        required: false
+        default: '14'
 
 permissions:
   contents: write
@@ -33,7 +38,7 @@ jobs:
       - name: Récupérer les nouveaux textes (DILA + Conseil des ministres)
         run: |
           python fetch_cdm.py
-          python weekly_update.py
+          JORF_DAYS="${{ github.event.inputs.days || '14' }}" python weekly_update.py
 
       - name: Committer les données mises à jour
         run: |

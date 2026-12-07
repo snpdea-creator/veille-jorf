@@ -57,6 +57,45 @@ AVIS_AUTRES_TERMS = ["secrétariat général pour les affaires régionales",
     "direction départementale de la protection des populations", "ddpp",
     "direction départementale de la cohésion sociale et de la protection des populations", "ddcspp",
     "secrétariat général aux affaires régionales", "sgar"]
+# Avis de vacance : services et directions du MASA non couverts ailleurs
+MASA_AVIS_TERMS = ["ministère chargé de l'agriculture", "ministre chargé de l'agriculture",
+    "dgal", "direction générale de l'alimentation", "dgpe",
+    "direction générale de la performance économique et environnementale des entreprises",
+    "cgaaer", "conseil général de l'alimentation, de l'agriculture et des espaces ruraux",
+    "secrétariat général du ministère de l'agriculture", "daaf",
+    "direction de l'alimentation, de l'agriculture et de la forêt"]
+# Avis de vacance : ministère de la transition écologique (MTE) et ses services
+MTE_AVIS_TERMS = ["transition écologique", "ministère de l'écologie",
+    "ministère chargé de l'environnement", "ministre chargé de l'environnement",
+    "dreal", "direction régionale de l'environnement, de l'aménagement et du logement",
+    "deal", "direction de l'environnement, de l'aménagement et du logement", "drieat",
+    "dirm", "direction interrégionale de la mer", "direction interdépartementale des routes",
+    "igedd", "inspection générale de l'environnement et du développement durable",
+    "commissariat général au développement durable", "dgaln",
+    "direction générale de l'aménagement, du logement et de la nature",
+    "dgpr", "direction générale de la prévention des risques",
+    "dgec", "direction générale de l'énergie et du climat",
+    "dgitm", "direction générale des infrastructures, des transports et des mobilités",
+    "secrétariat général des ministères chargés de l'aménagement du territoire et de la transition écologique"]
+# Textes signés par le MASA retenus s'ils touchent les EPLEFPA, l'enseignement agricole ou les personnels de direction
+EA_PERDIR_TERMS = ["lycée agricole", "lycées agricoles",
+    "lycée d'enseignement général et technologique agricole", "lycée professionnel agricole",
+    "établissement public local d'enseignement", "établissements publics locaux d'enseignement",
+    "exploitation agricole annexée", "exploitations agricoles annexées",
+    "atelier technologique", "ateliers technologiques",
+    "centre de formation d'apprentis", "centres de formation d'apprentis", "cfa", "apprentissage", "apprentis",
+    "baccalauréat professionnel", "baccalauréat technologique", "brevet de technicien supérieur",
+    "certificat d'aptitude professionnelle agricole", "capa", "bepa", "diplôme", "diplômes",
+    "examen", "examens", "référentiel", "bourses", "calendrier scolaire", "année scolaire",
+    "élèves", "étudiants", "personnels de direction", "chef d'établissement", "chefs d'établissement",
+    "proviseur", "proviseurs", "directeur d'établissement", "directeurs d'établissement",
+    "directeur adjoint", "directeurs adjoints", "emploi de direction", "emplois de direction",
+    "statut d'emploi", "emploi fonctionnel", "emplois fonctionnels", "bonification indiciaire",
+    "logement de fonction", "concession de logement", "conseil d'administration",
+    "enseignement technique agricole", "formation professionnelle continue",
+    "inspection de l'enseignement agricole", "inspecteur de l'enseignement agricole",
+    "professeurs certifiés de l'enseignement agricole", "professeurs de lycée professionnel agricole",
+    "conseiller principal d'éducation", "conseillers principaux d'éducation"]
 MASA_MINISTRY_TERMS = ["ministère de l'agriculture", "agro-alimentaire", "souveraineté alimentaire"]
 
 CATEGORIES = {
@@ -185,7 +224,8 @@ def categorize(entry):
     mentions_masa_ministry = has_any(text, MASA_MINISTRY_TERMS)
     is_ddets_family = has_any(text, EMPLOI_TRAVAIL_TERMS)
 
-    is_vacance_avis = has_any(text, ["avis de vacance d'un emploi", "avis de vacance d un emploi",
+    is_mte_author = ("transition écologique" in author.lower() or "écologie" in author.lower())
+    is_vacance_avis = title.lower().startswith("avis de vacance") or has_any(text, ["avis de vacance d'un emploi", "avis de vacance d un emploi",
         "avis de vacance d'un emploi de direction", "avis de vacance d un emploi de direction"])
 
     # Section "avis de vacance" généralisée :
@@ -194,6 +234,8 @@ def categorize(entry):
     is_avis_vacance = is_vacance_avis and (
         is_masa_service or is_masa_office or is_agri_edu or is_ddets_family or mentions_masa_ministry
         or has_any(text, AVIS_AUTRES_TERMS)
+        or is_masa_author or is_mte_author
+        or has_any(text, MASA_AVIS_TERMS) or has_any(text, MTE_AVIS_TERMS)
     )
 
     in_scope = is_masa_author or is_agri_edu or is_masa_office or is_masa_service or is_avis_vacance
@@ -241,6 +283,9 @@ def categorize(entry):
     if has_any(title.lower(), ["organisation", "attributions", "secrétariat général", "portant création d'une direction",
             "portant création d'un service", "portant création d'une mission", "structure des directions"]):
         return ["organisation_admin"]
+    # Texte signé par le MASA touchant les EPLEFPA, l'enseignement agricole ou les personnels de direction
+    if is_masa_author and has_any(text, EA_PERDIR_TERMS):
+        return ["enseignement_agricole"]
     # MASA-scope sans événement RH ni contenu d'enseignement agricole -> arrêté technique, exclu
     return []
 

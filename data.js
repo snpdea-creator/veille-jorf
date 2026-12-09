@@ -1,5 +1,5 @@
 const JO_DATA = {
-  "generated_at": "2026-12-08T23:03:48.504664+00:00",
+  "generated_at": "2026-12-09T22:41:02.389079+00:00",
   "categories": {
     "enseignement_agricole": "Enseignement agricole & EPLEFPA",
     "concours": "Concours & recrutements MASA",
@@ -10,6 +10,66 @@ const JO_DATA = {
   },
   "weeks": {
     "2026-W50": [
+      {
+        "title": "Arrêté du 26 novembre 2026 modifiant l'arrêté du 9 juillet 2026 portant autorisation d'ouverture de la formation conduisant au diplôme d'Etat de paysagiste et relatif à l'attribution du grade de master aux titulaires du diplôme d'Etat de paysagiste",
+        "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055207768",
+        "id": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055207768",
+        "date": "2026-12-09",
+        "author": "Ministère de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire",
+        "nature": "ARRETE",
+        "summary": "La ministre de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire, la ministre de la culture et le ministre de l'enseignement supérieur, de la recherche et de l'espace, Vu le code de l'éducation, notamment ses articles L. 123-1, L. 613-1, D. 612-34, D. 612-35, D. 613-1 et D. 613-5 ; Vu le code rural et de la pêche maritime, notamment ses articles D. 812-27, D. 812-28 et D. 812-29 ; Vu le décret n° 94-1225 du 30 décembre 1994 modifié portant organisation de l'Ecole nationale s",
+        "categories": [
+          "enseignement_agricole"
+        ]
+      },
+      {
+        "title": "Arrêté du 7 décembre 2026 portant nomination du directeur adjoint de l'alimentation, de l'agriculture et de la forêt de La Réunion",
+        "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055208379",
+        "id": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055208379",
+        "date": "2026-12-09",
+        "author": "Ministère de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire",
+        "nature": "ARRETE",
+        "summary": "Le Premier ministre, la ministre de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire et la ministre des outre-mer, Vu le code général de la fonction publique ; Vu le décret n° 2010-1582 du 17 décembre 2010 modifié relatif à l'organisation et aux missions des services de l'Etat dans les départements et les régions d'outre-mer, à Mayotte et à Saint-Pierre-et-Miquelon ; Vu le décret n° 2019-1594 du 31 décembre 2019 relatif aux emplois de direction de l'Etat ; Vu l'arrêté du 11",
+        "categories": [
+          "nominations"
+        ]
+      },
+      {
+        "title": "Avis de vacance de l'emploi de directeur régional et interdépartemental adjoint de la direction régionale et interdépartementale de l'économie, de l'emploi, du travail et des solidarités d'Ile-de-France, chargé des fonctions de directeur de l'unité départementale du Val-de-Marne",
+        "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055208643",
+        "id": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055208643",
+        "date": "2026-12-09",
+        "author": "Ministère du travail et des solidarités",
+        "nature": "AVIS",
+        "summary": "",
+        "categories": [
+          "avis_vacance"
+        ]
+      },
+      {
+        "title": "Avis de vacance d'un emploi de directeur de l'établissement public du parc national de La Réunion",
+        "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055208654",
+        "id": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055208654",
+        "date": "2026-12-09",
+        "author": "Ministère de la transition écologique, de la biodiversité et des négociations internationales sur le climat et la nature",
+        "nature": "AVIS",
+        "summary": "",
+        "categories": [
+          "avis_vacance"
+        ]
+      },
+      {
+        "title": "Avis de vacance de l'emploi de directeur régional et interdépartemental adjoint de la direction régionale et interdépartementale de l'économie, de l'emploi, du travail et des solidarités d'Ile-de-France, chargé des fonctions de directeur de l'unité départementale du Val-de-Marne",
+        "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055208658",
+        "id": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055208658",
+        "date": "2026-12-09",
+        "author": "Ministère de l'économie, des finances et de la souveraineté industrielle, énergétique et numérique",
+        "nature": "AVIS",
+        "summary": "",
+        "categories": [
+          "avis_vacance"
+        ]
+      },
       {
         "title": "Avis de vacance d'un emploi de directeur régional adjoint, chargé des fonctions de responsable du pôle « concurrence, consommation, répression des fraudes et métrologie » à la direction régionale et interdépartementale de l'économie, de l'emploi, du travail et des solidarités d'Ile-de-France",
         "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055202533",
@@ -3334,6 +3394,6 @@ const JO_DATA = {
       }
     ]
   },
-  "total_texts": 274,
+  "total_texts": 279,
   "scope_note": "Journal officiel (JORF) via Légifrance. Le Bulletin officiel du ministère de l'Agriculture (BO Agri) est exclu du périmètre."
 };

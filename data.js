@@ -1,5 +1,5 @@
 const JO_DATA = {
-  "generated_at": "2026-12-09T22:41:02.389079+00:00",
+  "generated_at": "2026-12-10T02:20:56.724359+00:00",
   "categories": {
     "enseignement_agricole": "Enseignement agricole & EPLEFPA",
     "concours": "Concours & recrutements MASA",
@@ -10,6 +10,162 @@ const JO_DATA = {
   },
   "weeks": {
     "2026-W50": [
+      {
+        "title": "Arrêté du 3 décembre 2026 autorisant au titre de l'année 2027 l'ouverture d'un concours interne pour le recrutement des élèves ingénieurs de l'agriculture et de l'environnement",
+        "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222579",
+        "id": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222579",
+        "date": "2026-12-10",
+        "author": "Ministère de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire",
+        "nature": "ARRETE",
+        "summary": "La ministre de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire, Vu le code général de la fonction publique ; Vu le décret n° 2006-8 du 4 janvier 2006 modifié relatif au statut particulier du corps des ingénieurs de l'agriculture et de l'environnement, notamment son article 7 ; Vu l'arrêté du 18 août 2017 fixant la liste des écoles nationales d'ingénieurs formant les ingénieurs de l'agriculture et de l'environnement ; Vu l'arrêté du 25 août 2017 fixant le programme et les r",
+        "categories": [
+          "statuts"
+        ]
+      },
+      {
+        "title": "Arrêté du 4 décembre 2026 portant application à l'établissement national des produits de l'agriculture et de la mer (FranceAgriMer) du décret n° 2016-1073 du 3 août 2016 relatif à la mise à disposition et à la conservation sur support électronique des bulletins de paie et de solde des agents publics et des bulletins de paie de certains agents de droit privé",
+        "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222599",
+        "id": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222599",
+        "date": "2026-12-10",
+        "author": "Ministère de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire",
+        "nature": "ARRETE",
+        "summary": "La ministre de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire et le ministre de l'action et des comptes publics, Vu le code rural et de la pêche maritime, notamment ses articles L. 621-1et R. 621-1 à R. 621-60 ; Vu le code général de la fonction publique, notamment son article L. 115-1 ; Vu le décret n° 86-83 du 17 janvier 1986 modifié relatif aux dispositions générales applicables aux agents contractuels de l'Etat ; Vu le décret n° 2016-1073 du 3 août 2016 modifié relati",
+        "categories": [
+          "enseignement_agricole"
+        ]
+      },
+      {
+        "title": "Arrêté du 4 décembre 2026 portant application pour l'Office de développement de l'économie agricole d'outre-mer du décret n° 2016-1073 du 3 août 2016 relatif à la mise à disposition et à la conservation sur support électronique des bulletins de paye et de solde des agents publics et des bulletins de paye de certains agents de droit privé",
+        "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222614",
+        "id": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222614",
+        "date": "2026-12-10",
+        "author": "Ministère de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire",
+        "nature": "ARRETE",
+        "summary": "La ministre de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire, la ministre des outre-mer et le ministre de l'action et des comptes publics, Vu le code général de la fonction publique, notamment son article L. 115-1 ; Vu le code rural et de la pêche maritime, notamment ses articles L. 696-1 et D. 696-1 à D. 696-13 ; Vu le décret n° 2016-1073 du 3 août 2016 relatif à la mise à disposition et à la conservation sur support électronique des bulletins de paye et de solde des ag",
+        "categories": [
+          "statuts"
+        ]
+      },
+      {
+        "title": "Arrêté du 4 décembre 2026 portant application pour l'Institut national de l'origine et de la qualité du décret n° 2016-1073 du 3 août 2016 relatif à la mise à disposition et à la conservation sur support électronique des bulletins de paye et de solde des agents publics et des bulletins de paye de certains agents de droit privé",
+        "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222630",
+        "id": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222630",
+        "date": "2026-12-10",
+        "author": "Ministère de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire",
+        "nature": "ARRETE",
+        "summary": "La ministre de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire et le ministre de l'action et des comptes publics, Vu le code général de la fonction publique, notamment son article L. 115-1 ; Vu le code rural et de la pêche maritime, notamment ses articles L. 642-5 et suivants et R. 642-1 et suivants ; Vu le décret n° 2010-1248 du 20 octobre 2010 fixant les dispositions applicables aux agents contractuels à durée indéterminée de l'Agence de services et de paiement, de l'Eta",
+        "categories": [
+          "statuts"
+        ]
+      },
+      {
+        "title": "Arrêté du 5 décembre 2026 homologuant le cahier des charges de l'appellation d'origine contrôlée « Armagnac »",
+        "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222648",
+        "id": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222648",
+        "date": "2026-12-10",
+        "author": "Ministère de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire",
+        "nature": "ARRETE",
+        "summary": "Le ministre des petites et moyennes entreprises, du commerce, de l'artisanat, du tourisme et du pouvoir d'achat, la ministre de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire et le ministre de l'action et des comptes publics, Vu le règlement (UE) n° 2019/787 du Parlement européen et du Conseil du 17 avril 2019 concernant la définition, la désignation, la présentation et l'étiquetage des boissons spiritueuses, l'utilisation des noms de boissons spiritueuses dans la présent",
+        "categories": [
+          "nominations"
+        ]
+      },
+      {
+        "title": "Arrêté du 7 décembre 2026 homologuant le cahier des charges de l'indication géographique « Genièvre Flandre Artois »",
+        "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222661",
+        "id": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222661",
+        "date": "2026-12-10",
+        "author": "Ministère de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire",
+        "nature": "ARRETE",
+        "summary": "Le ministre des petites et moyennes entreprises, du commerce, de l'artisanat, du tourisme et du pouvoir d'achat, la ministre de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire et le ministre de l'action et des comptes publics, Vu le règlement (UE) n° 2019/787 du Parlement européen et du Conseil du 17 avril 2019 concernant la définition, la désignation, la présentation et l'étiquetage des boissons spiritueuses, l'utilisation des noms de boissons spiritueuses dans la présent",
+        "categories": [
+          "nominations"
+        ]
+      },
+      {
+        "title": "Arrêté du 4 novembre 2026 portant nomination des membres du jury du certificat d'aptitude aux fonctions de chef de centre d'insémination artificielle dans les espèces chevaline et asine pour la session de 2027",
+        "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055223386",
+        "id": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055223386",
+        "date": "2026-12-10",
+        "author": "Ministère de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire",
+        "nature": "ARRETE",
+        "summary": "",
+        "categories": [
+          "nominations"
+        ]
+      },
+      {
+        "title": "Arrêté du 3 décembre 2026 portant nomination d'une directrice régionale adjointe de l'alimentation, de l'agriculture et de la forêt (Bourgogne-Franche-Comté)",
+        "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055223388",
+        "id": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055223388",
+        "date": "2026-12-10",
+        "author": "Ministère de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire",
+        "nature": "ARRETE",
+        "summary": "",
+        "categories": [
+          "nominations"
+        ]
+      },
+      {
+        "title": "Arrêté du 4 décembre 2026 modifiant l'arrêté du 9 septembre 2024 portant nomination des membres du conseil spécialisé de FranceAgriMer « grandes cultures »",
+        "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055223390",
+        "id": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055223390",
+        "date": "2026-12-10",
+        "author": "Ministère de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire",
+        "nature": "ARRETE",
+        "summary": "",
+        "categories": [
+          "nominations"
+        ]
+      },
+      {
+        "title": "Arrêté du 8 décembre 2026 portant nomination à la commission des comptes de l'agriculture de la Nation",
+        "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055223392",
+        "id": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055223392",
+        "date": "2026-12-10",
+        "author": "Ministère de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire",
+        "nature": "ARRETE",
+        "summary": "",
+        "categories": [
+          "nominations"
+        ]
+      },
+      {
+        "title": "Avis de vacance du poste de directeur de l'établissement public du Parc national du Mercantour",
+        "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055224259",
+        "id": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055224259",
+        "date": "2026-12-10",
+        "author": "Ministère de la transition écologique, de la biodiversité et des négociations internationales sur le climat et la nature",
+        "nature": "AVIS",
+        "summary": "",
+        "categories": [
+          "avis_vacance"
+        ]
+      },
+      {
+        "title": "Avis de vacance d'un emploi de chef de service (administration centrale)",
+        "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055224263",
+        "id": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055224263",
+        "date": "2026-12-10",
+        "author": "Ministère de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire",
+        "nature": "AVIS",
+        "summary": "",
+        "categories": [
+          "avis_vacance"
+        ]
+      },
+      {
+        "title": "Avis de vacance de l'emploi de directeur de l'Institut Agro Montpellier",
+        "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055224273",
+        "id": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055224273",
+        "date": "2026-12-10",
+        "author": "Ministère de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire",
+        "nature": "AVIS",
+        "summary": "",
+        "categories": [
+          "avis_vacance"
+        ]
+      },
       {
         "title": "Arrêté du 26 novembre 2026 modifiant l'arrêté du 9 juillet 2026 portant autorisation d'ouverture de la formation conduisant au diplôme d'Etat de paysagiste et relatif à l'attribution du grade de master aux titulaires du diplôme d'Etat de paysagiste",
         "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055207768",
@@ -3394,6 +3550,6 @@ const JO_DATA = {
       }
     ]
   },
-  "total_texts": 279,
+  "total_texts": 292,
   "scope_note": "Journal officiel (JORF) via Légifrance. Le Bulletin officiel du ministère de l'Agriculture (BO Agri) est exclu du périmètre."
 };

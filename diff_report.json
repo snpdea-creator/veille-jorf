@@ -1,75 +1,10 @@
 {
-  "run_at": "2026-12-12T00:43:34.494024+00:00",
+  "run_at": "2026-12-12T05:02:33.210277+00:00",
   "feeds_succeeded": 1,
   "feeds_total": 1,
   "source": "DILA",
-  "new_count": 5,
-  "new_by_category": {
-    "concours": 1,
-    "statuts": 3,
-    "enseignement_agricole": 1
-  },
-  "new_items": [
-    {
-      "title": "Arrêté du 20 novembre 2026 portant ouverture du concours commun d'admission dans la formation conduisant à la délivrance du diplôme d'Etat de paysagiste pour la session 2027",
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055240437",
-      "id": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055240437",
-      "date": "2026-12-12",
-      "author": "Ministère de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire",
-      "nature": "ARRETE",
-      "summary": "La ministre de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire, la ministre de la culture et le ministre de l'enseignement supérieur, de la recherche et de l'espace, Vu le code de l'éducation, notamment son livre VI ; Vu le code rural et de la pêche maritime, notamment ses articles D. 812-27 à D. 812-29 ; Vu l'arrêté du 22 janvier 2021 relatif aux modalités d'admission dans la formation conduisant au diplôme d'Etat de paysagiste, Arrêtent :",
-      "categories": [
-        "concours"
-      ]
-    },
-    {
-      "title": "Arrêté du 9 décembre 2026 modifiant le Catalogue officiel des espèces et variétés de plantes cultivées en France (semences de betteraves et de chicorée industrielle)",
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055240452",
-      "id": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055240452",
-      "date": "2026-12-12",
-      "author": "Ministère de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire",
-      "nature": "ARRETE",
-      "summary": "La ministre de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire, Vu le code rural et de la pêche maritime, notamment ses articles D. 661-1 à D. 661-11 ; Vu le décret n° 81-605 du 18 mai 1981 modifié pris pour l'application de la loi du 1 er août 1905 sur la répression des fraudes, en ce qui concerne le commerce des semences et plants ; Vu l'arrêté du 15 mai 2026 modifiant le Catalogue officiel des espèces et des variétés de plantes cultivées en France (semences de betterave",
-      "categories": [
-        "statuts"
-      ]
-    },
-    {
-      "title": "Arrêté du 9 décembre 2026 modifiant le Catalogue officiel des espèces et variétés de plantes cultivées en France (semences de lin et de chanvre)",
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055240462",
-      "id": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055240462",
-      "date": "2026-12-12",
-      "author": "Ministère de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire",
-      "nature": "ARRETE",
-      "summary": "La ministre de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire, Vu le code rural et de la pêche maritime, notamment ses articles D. 661-1 à D. 661-11 ; Vu le décret n° 81-605 du 18 mai 1981 modifié pris pour l'application de la loi du 1 er août 1905 sur la répression des fraudes, en ce qui concerne le commerce des semences et plants ; Vu l'arrêté du 18 août 2026 modifiant le Catalogue officiel des espèces et des variétés de plantes cultivées en France (semences de lin et d",
-      "categories": [
-        "statuts"
-      ]
-    },
-    {
-      "title": "Arrêté du 9 décembre 2026 modifiant le Catalogue officiel des espèces et variétés de plantes cultivées en France (semences de maïs et de sorgho)",
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055240470",
-      "id": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055240470",
-      "date": "2026-12-12",
-      "author": "Ministère de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire",
-      "nature": "ARRETE",
-      "summary": "La ministre de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire, Vu le code rural et de la pêche maritime, notamment ses articles D. 661-1 à D. 661-11 ; Vu le décret n° 81-605 du 18 mai 1981 modifié pris pour l'application de la loi du 1 er août 1905 sur la répression des fraudes, en ce qui concerne le commerce des semences et plants ; Vu l'arrêté du 18 août 2026 modifiant le Catalogue officiel des espèces et des variétés de plantes cultivées en France (semences de maïs et ",
-      "categories": [
-        "statuts"
-      ]
-    },
-    {
-      "title": "Arrêté du 10 décembre 2026 fixant au titre de l'année 2026 le montant de l'aide financière attribuée à l'association gestionnaire de l'Institut de formation pédagogique de l'enseignement agricole privé",
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055240482",
-      "id": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055240482",
-      "date": "2026-12-12",
-      "author": "Ministère de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire",
-      "nature": "ARRETE",
-      "summary": "La ministre de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire et le ministre de l'action et des comptes publics, Vu le code rural et de la pêche maritime, notamment ses articles L. 813-9, L. 813-10 (2°) et R. 813-59 ; Vu la loi n° 2026-103 du 19 février 2026 de finances pour 2026 ; Vu le décret n° 2026-108 du 19 février 2026 pris en application de l'article 44 de la loi organique n° 2001-692 du 1 er août 2001 relative aux lois de finances au titre de la loi n° 2026-103 du",
-      "categories": [
-        "enseignement_agricole"
-      ]
-    }
-  ],
+  "new_count": 0,
+  "new_by_category": {},
+  "new_items": [],
   "all_ok": true
 }

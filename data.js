@@ -1,5 +1,5 @@
 const JO_DATA = {
-  "generated_at": "2026-12-12T05:02:33.210277+00:00",
+  "generated_at": "2026-12-15T03:57:57.352838+00:00",
   "categories": {
     "enseignement_agricole": "Enseignement agricole & EPLEFPA",
     "concours": "Concours & recrutements MASA",
@@ -9,7 +9,57 @@ const JO_DATA = {
     "organisation_admin": "Organisation administrative du MASA"
   },
   "weeks": {
+    "2026-W51": [
+      {
+        "title": "Arrêté du 11 décembre 2026 portant cessation de fonctions au cabinet de la ministre de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire",
+        "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055253571",
+        "id": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055253571",
+        "date": "2026-12-15",
+        "author": "Ministère de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire",
+        "nature": "ARRETE",
+        "summary": "La ministre de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire, Vu le décret n° 2017-1098 du 14 juin 2017 relatif aux collaborateurs du Président de la République et des membres du Gouvernement ; Vu le décret n° 2024-892 du 23 septembre 2024 modifié relatif à la composition des cabinets ministériels ; Vu le décret du 10 octobre 2025 portant nomination du Premier ministre ; Vu le décret du 12 octobre 2025 relatif à la composition du Gouvernement ; Vu l'arrêté du 17 février ",
+        "categories": [
+          "nominations"
+        ]
+      }
+    ],
     "2026-W50": [
+      {
+        "title": "Arrêté du 10 décembre 2026 autorisant au titre de l'année 2027 l'ouverture d'examens professionnels pour l'avancement aux grades de technicien principal et de chef technicien du ministère chargé de l'agriculture",
+        "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055241586",
+        "id": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055241586",
+        "date": "2026-12-13",
+        "author": "Ministère de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire",
+        "nature": "ARRETE",
+        "summary": "La ministre de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire, Vu le code général de la fonction publique ; Vu le décret n° 2009-1388 du 11 novembre 2009 modifié portant dispositions statutaires communes à divers corps de fonctionnaires de la catégorie B de la fonction publique de l'Etat ; Vu le décret n° 2011-489 du 4 mai 2011 modifié portant statut particulier du corps des techniciens supérieurs du ministère chargé de l'agriculture ; Vu le décret n° 2022-1209 du 31 août",
+        "categories": [
+          "statuts"
+        ]
+      },
+      {
+        "title": "Arrêté du 9 décembre 2026 modifiant le Catalogue officiel des espèces et variétés de plantes cultivées en France (semences de céréales à paille)",
+        "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055241557",
+        "id": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055241557",
+        "date": "2026-12-13",
+        "author": "Ministère de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire",
+        "nature": "ARRETE",
+        "summary": "La ministre de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire, Vu le code rural et de la pêche maritime, notamment ses articles D. 661-1 à D. 661-11 ; Vu le décret n° 81-605 du 18 mai 1981 modifié pris pour l'application de la loi du 1 er août 1905 sur la répression des fraudes, en ce qui concerne le commerce des semences et plants ; Vu l'arrêté du 13 octobre 2026 modifiant le Catalogue officiel des espèces et des variétés de plantes cultivées en France (semences de céréa",
+        "categories": [
+          "statuts"
+        ]
+      },
+      {
+        "title": "Décret du 11 décembre 2026 portant nomination d'un inspecteur général (groupe I) au Conseil général de l'alimentation, de l'agriculture et des espaces ruraux",
+        "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055241984",
+        "id": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055241984",
+        "date": "2026-12-13",
+        "author": "Ministère de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire",
+        "nature": "DECRET",
+        "summary": "Le Président de la République, Sur le rapport du Premier ministre et de la ministre de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire, Vu le code général de la fonction publique ; Vu le décret n° 2022-335 du 9 mars 2022 modifié relatif aux services d'inspection générale ou de contrôle et aux emplois au sein de ces services ; Vu le décret n° 2022-1637 du 23 décembre 2022 relatif à l'organisation et au fonctionnement du Conseil général de l'alimentation, de l'agriculture et",
+        "categories": [
+          "nominations"
+        ]
+      },
       {
         "title": "Arrêté du 20 novembre 2026 portant ouverture du concours commun d'admission dans la formation conduisant à la délivrance du diplôme d'Etat de paysagiste pour la session 2027",
         "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055240437",
@@ -3646,6 +3696,6 @@ const JO_DATA = {
       }
     ]
   },
-  "total_texts": 300,
+  "total_texts": 304,
   "scope_note": "Journal officiel (JORF) via Légifrance. Le Bulletin officiel du ministère de l'Agriculture (BO Agri) est exclu du périmètre."
 };

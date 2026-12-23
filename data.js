@@ -1,5 +1,5 @@
 const JO_DATA = {
-  "generated_at": "2026-12-22T18:43:40.477601+00:00",
+  "generated_at": "2026-12-23T15:03:11.551865+00:00",
   "categories": {
     "enseignement_agricole": "Enseignement agricole & EPLEFPA",
     "concours": "Concours & recrutements MASA",
@@ -10,6 +10,42 @@ const JO_DATA = {
   },
   "weeks": {
     "2026-W52": [
+      {
+        "title": "Arrêté du 18 décembre 2026 relatif à la société d'intérêt collectif agricole (SICA) POM'ALPES et modifiant l'arrêté du 30 octobre 1997 portant reconnaissance en qualité d'organisation de producteurs dans le secteur des fruits et légumes",
+        "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055318379",
+        "id": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055318379",
+        "date": "2026-12-23",
+        "author": "Ministère de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire",
+        "nature": "ARRETE",
+        "summary": "La ministre de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire, Vu le règlement (UE) n° 1308/2013 du Parlement européen et du Conseil du 17 décembre 2013 portant organisation commune des marchés des produits agricoles ; Vu le règlement (UE) n° 543/2011 de la Commission du 7 juin 2011 portant modalités d'application du règlement (UE) n° 1308/2013 en ce qui concerne le secteur des fruits et légumes et des fruits et légumes transformés ; Vu le règlement délégué (UE) 2017/891 ",
+        "categories": [
+          "organisation_admin"
+        ]
+      },
+      {
+        "title": "Arrêté du 18 décembre 2026 relatif à l'association ELVEA Atlantique Maine Vendée (ELVEA AMV) et modifiant l'arrêté du 9 juillet 2004 portant reconnaissance en qualité d'organisation de producteurs dans le secteur élevage pour la production de viande bovine",
+        "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055318387",
+        "id": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055318387",
+        "date": "2026-12-23",
+        "author": "Ministère de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire",
+        "nature": "ARRETE",
+        "summary": "La ministre de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire, Vu le règlement (UE) n° 1308/2013 du Parlement européen et du Conseil du 17 décembre 2013 portant organisation commune des marchés des produits agricoles ; Vu le code rural et de la pêche maritime, notamment le titre V de son livre V et ses articles L. 551-1, D. 551-1 à D. 551-6, D. 551-18 à D. 551-30 et D. 553-1 à D. 553-5 ; Vu l'arrêté du 9 juillet 2004 portant reconnaissance en qualité d'organisation de pro",
+        "categories": [
+          "organisation_admin"
+        ]
+      },
+      {
+        "title": "Arrêté du 18 décembre 2026 portant nomination au comité directeur du Haut Conseil de la coopération agricole",
+        "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055319720",
+        "id": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055319720",
+        "date": "2026-12-23",
+        "author": "Ministère de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire",
+        "nature": "ARRETE",
+        "summary": "",
+        "categories": [
+          "nominations"
+        ]
+      },
       {
         "title": "Arrêté du 18 décembre 2026 portant retrait de la reconnaissance de l'association Eleveurs et acheteurs associés de Maine-et-Loire « ELVEA 49 » en qualité d'organisation de producteurs dans le secteur de l'élevage pour la production de viande bovine",
         "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055309422",
@@ -3962,6 +3998,6 @@ const JO_DATA = {
       }
     ]
   },
-  "total_texts": 326,
+  "total_texts": 329,
   "scope_note": "Journal officiel (JORF) via Légifrance. Le Bulletin officiel du ministère de l'Agriculture (BO Agri) est exclu du périmètre."
 };

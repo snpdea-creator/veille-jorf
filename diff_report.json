@@ -1,38 +1,10 @@
 {
-  "run_at": "2026-12-31T15:36:26.811761+00:00",
+  "run_at": "2026-12-31T19:29:10.821787+00:00",
   "feeds_succeeded": 1,
   "feeds_total": 1,
   "source": "DILA",
-  "new_count": 2,
-  "new_by_category": {
-    "nominations": 1,
-    "enseignement_agricole": 1
-  },
-  "new_items": [
-    {
-      "title": "Arrêté du 29 décembre 2026 fixant le nombre maximum de loups (Canis lupus) dont la destruction est autorisée au titre de l'année 2027",
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055401251",
-      "id": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055401251",
-      "date": "2026-12-31",
-      "author": "Ministère de la transition écologique, de la biodiversité et des négociations internationales sur le climat et la nature",
-      "nature": "ARRETE",
-      "summary": "La ministre de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire et le ministre délégué auprès de la ministre de la transition écologique, de la biodiversité et des négociations internationales sur le climat et la nature, chargé de la transition écologique, Vu le code de l'environnement, notamment son article L. 411-1 tel que modifié par l'article 39 de la loi n° 2026-796 du 18 août 2026 d'urgence pour la protection et la souveraineté agricoles ; Vu le décret n° 2018-786 du ",
-      "categories": [
-        "nominations"
-      ]
-    },
-    {
-      "title": "Arrêté du 16 décembre 2026 modifiant l'arrêté du 4 mars 2022 relatif à l'agrément provisoire de l'Institut polytechnique UniLaSalle pour délivrer un certificat d'études fondamentales vétérinaires et organiser une année d'approfondissement réservée aux titulaires de ce certificat dont la validation permet d'accéder au diplôme d'Etat de docteur vétérinaire",
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055401778",
-      "id": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055401778",
-      "date": "2026-12-31",
-      "author": "Ministère de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire",
-      "nature": "ARRETE",
-      "summary": "La ministre de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire, Vu le code rural et de la pêche maritime, notamment ses articles L. 813-11, R. 812-50 à D. 812-60 et R. 812-70-2 à R. 813-70-4 ; Vu le code de l'éducation, notamment son article L. 731-1 ; Vu l'arrêté du 3 décembre 2020 relatif aux études vétérinaires, notamment son article 5 ; Vu l'arrêté du 20 décembre 2021 relatif au contenu du dossier de demande d'agrément des établissements d'enseignement supérieur agrico",
-      "categories": [
-        "enseignement_agricole"
-      ]
-    }
-  ],
+  "new_count": 0,
+  "new_by_category": {},
+  "new_items": [],
   "all_ok": true
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T19:29:10.821787+00:00",
+  "generated_at": "2027-01-01T15:57:45.131421+00:00",
   "categories": {
     "enseignement_agricole": "Enseignement agricole & EPLEFPA",
     "concours": "Concours & recrutements MASA",
@@ -10,6 +10,54 @@
   },
   "weeks": {
     "2026-W53": [
+      {
+        "title": "Arrêté du 29 décembre 2026 portant extension de l'accord conclu dans le cadre de l'association d'organisations de producteurs Cerafel, relatif au financement d'actions collectives dans la filière des fruits et légumes frais pour les années 2026, 2027 et 2028",
+        "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055474885",
+        "id": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055474885",
+        "date": "2027-01-01",
+        "author": "Ministère de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire",
+        "nature": "ARRETE",
+        "summary": "La ministre de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire, Vu le règlement (CE) n° 1308/2013 du Parlement européen et du Conseil du 17 décembre 2013, portant organisation commune des marchés des produits agricoles ; Vu le règlement délégué (UE) 2017/891 de la Commission du 13 mars 2017 complétant le règlement (UE) n° 1308/2013 du Parlement européen et du Conseil en ce qui concerne les secteurs des fruits et légumes et des produits transformés à base de fruits et légum",
+        "categories": [
+          "enseignement_agricole"
+        ]
+      },
+      {
+        "title": "Décret du 30 décembre 2026 portant nomination d'un inspecteur général (groupe I) au Conseil général de l'alimentation, de l'agriculture et des espaces ruraux",
+        "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055475220",
+        "id": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055475220",
+        "date": "2027-01-01",
+        "author": "Ministère de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire",
+        "nature": "DECRET",
+        "summary": "Le Président de la République, Sur le rapport du Premier ministre et de la ministre de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire, Vu le code général de la fonction publique ; Vu le décret n° 2022-335 du 9 mars 2022 modifié relatif aux services d'inspection générale ou de contrôle et aux emplois au sein de ces services ; Vu le décret n° 2022-1637 du 23 décembre 2022 relatif à l'organisation et au fonctionnement du Conseil général de l'alimentation, de l'agriculture et",
+        "categories": [
+          "nominations"
+        ]
+      },
+      {
+        "title": "Décret du 30 décembre 2026 portant nomination de la directrice de l'Office de développement de l'économie agricole d'outre-mer",
+        "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055475227",
+        "id": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055475227",
+        "date": "2027-01-01",
+        "author": "Ministère de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire",
+        "nature": "DECRET",
+        "summary": "Le Président de la République, Sur le rapport du Premier ministre, de la ministre de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire et de la ministre des outre-mer, Vu le code rural et de la pêche maritime, notamment son article D. 696-8, Décrète :",
+        "categories": [
+          "nominations"
+        ]
+      },
+      {
+        "title": "Décret du 31 décembre 2026 portant nomination du président du conseil d'administration de l'Office de développement de l'économie agricole d'outre-mer (ODEADOM)",
+        "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055475232",
+        "id": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055475232",
+        "date": "2027-01-01",
+        "author": "Ministère de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire",
+        "nature": "DECRET",
+        "summary": "Le Président de la République, Sur le rapport du Premier ministre, de la ministre de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire et de la ministre des outre-mer, Vu le code rural et de la pêche maritime, notamment son article D. 696-5 ; Vu la délibération du conseil d'administration de l'office de développement de l'économie agricole d'outre-mer en date du 19 novembre 2026 ; Vu la proposition de la ministre de l'agriculture, de l'agro-alimentaire et de la souveraineté ",
+        "categories": [
+          "nominations"
+        ]
+      },
       {
         "title": "Arrêté du 29 décembre 2026 fixant le nombre maximum de loups (Canis lupus) dont la destruction est autorisée au titre de l'année 2027",
         "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055401251",
@@ -4276,6 +4324,6 @@
       }
     ]
   },
-  "total_texts": 352,
+  "total_texts": 356,
   "scope_note": "Journal officiel (JORF) via Légifrance. Le Bulletin officiel du ministère de l'Agriculture (BO Agri) est exclu du périmètre."
 }
